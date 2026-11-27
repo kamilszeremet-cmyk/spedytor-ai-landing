@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Demo kalkulatora – dane przykładowe | VAN HUNTER</title>
+<link rel="stylesheet" href="/spedytor-ai-landing/styles.css">
+</head>
+<body>
+<div class="demo-bar" role="note">DEMO · ładunki to <strong>dane przykładowe</strong> (fikcyjne), nie pochodzą z żadnej giełdy · liczone w Twojej przeglądarce</div>
+<nav class="wrap topnav"><a href="/spedytor-ai-landing/"><strong>VAN HUNTER</strong></a><span><a href="/spedytor-ai-landing/#zapis">Lista oczekujących</a></span></nav>
+<main class="wrap">
+  <section class="card">
+    <h1>Dopasuj ładunki do trasy <span class="tag">dane przykładowe</span></h1>
+    <form id="match-form" autocomplete="off">
+      <label for="route">Twoja trasa</label>
+      <input id="route" name="route" value="Brzeg → Lyon, wolny od pt" maxlength="300" required>
+      <div class="row">
+        <label class="radio"><input type="radio" name="profile" value="p35" checked> Bus do 3,5 t</label>
+        <label class="radio"><input type="radio" name="profile" value="p25"> Bus do 2,5 t</label>
+      </div>
+      <button class="btn" type="submit" id="match-btn">Pokaż ładunki</button>
+    </form>
+    <p class="hint">Przykłady: „Wrocław → Mediolan od pon”, „Opole, od jutra”, „Katowice → Berlin”.</p>
+    <div id="match-out" aria-live="polite"></div>
+  </section>
+</main>
+<footer class="wrap foot"><a href="/spedytor-ai-landing/polityka-prywatnosci/">Polityka prywatności</a></footer>
+<script src="/spedytor-ai-landing/config.js"></script>
+<script src="/spedytor-ai-landing/site.js"></script>
+<script src="/spedytor-ai-landing/demo/core.js"></script>
+<script src="/spedytor-ai-landing/demo/demo.js"></script>
+</body>
+</html>
